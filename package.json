@@ -1,7 +1,6 @@
 {
   "name": "dsh-sidebar-strip",
   "version": "0.1.0",
-  "private": true,
   "description": "把 DSH 侧边栏的插件入口收进顶部一行：单行图标条 + 横向滑动，展开态生效，收起态不变",
   "type": "module",
   "main": "./lib/index.js",
@@ -18,6 +17,30 @@
   ],
   "engines": {
     "node": ">=22"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "deepseek",
+    "plugin",
+    "plugin-system",
+    "sidebar",
+    "ui",
+    "css-injection"
+  ],
+  "author": "xiaozishan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaozishan/dsh-sidebar-strip.git"
+  },
+  "homepage": "https://github.com/xiaozishan/dsh-sidebar-strip#readme",
+  "bugs": {
+    "url": "https://github.com/xiaozishan/dsh-sidebar-strip/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   },
   "dsh": {
     "bundle": {

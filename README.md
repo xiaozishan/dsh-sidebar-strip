@@ -1,5 +1,7 @@
 # dsh-sidebar-strip
 
+[![npm](https://img.shields.io/npm/v/dsh-sidebar-strip.svg)](https://www.npmjs.com/package/dsh-sidebar-strip)
+
 把 DeepSeek Harness 侧边栏里「每个插件入口各占一行」的竖列，收成**顶部一行图标条**，超出宽度时**横向滑动**。展开态生效；56px 收起态（rail）保持原样。
 
 ## 长什么样
@@ -19,7 +21,15 @@ bash install.sh                 # 默认装到 ~/.dsh/profiles/desktop
 bash install.sh ~/.dsh/profiles/desktop
 ```
 
-安装脚本会：
+也可以直接从 npm 装（先把包装进 profile，再手写一条 bundle 记录）：
+
+```bash
+cd ~/.dsh/profiles/desktop
+npm i dsh-sidebar-strip
+# 然后在同一目录的 package.json 里，把 "dsh-sidebar-strip" 加到 dsh.profile.bundles 末尾
+```
+
+`install.sh` 会把这两步一次做完。安装脚本会：
 
 1. 备份 `profile/package.json` 为 `package.json.bak.<时间戳>`
 2. 复制本包到 `profile/local-plugins/dsh-sidebar-strip` 与 `profile/node_modules/dsh-sidebar-strip`
