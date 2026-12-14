@@ -1,6 +1,6 @@
 {
   "name": "dsh-sidebar-strip",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "把 DSH 侧边栏的插件入口收进顶部一行：单行图标条 + 横向滑动，展开态生效，收起态不变",
   "type": "module",
   "main": "./lib/index.js",
